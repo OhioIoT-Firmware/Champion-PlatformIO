@@ -109,7 +109,7 @@ The device id is generated once, on first boot, from the hardware random number 
 | `wifi_tools` | connects to WiFi and retries every 10 seconds |
 | `mqtt` | connects to the broker, publishes, and subscribes |
 | `events` | counts boots, drops, and retries, saved in NVS |
-| `messages` | routes incoming topics to handlers |
+| `router` | routes incoming topics to handlers |
 | `metrics` | reads chip, memory, signal, and uptime |
 | `monitor` | publishes identity and a heartbeat |
 | `json` | builds small JSON objects in a char buffer |
@@ -117,6 +117,8 @@ The device id is generated once, on first boot, from the hardware random number 
 | `power` | low-power connected mode, or deep sleep on a timer |
 | `provisioner` | WiFi setup page when no password is saved |
 | `settings` | values the app can change, saved in NVS |
+| `counters` | saved whole-number counters that survive a reboot |
+| `flags` | saved on/off values that survive a reboot |
 
 ## Layout
 
@@ -134,7 +136,7 @@ modules/
     wifi_tools/
     mqtt/
     events/
-    messages/
+    router/
     metrics/
     monitor/
     json/
@@ -142,6 +144,8 @@ modules/
     power/
     provisioner/
     settings/
+    counters/
+    flags/
 ```
 
 ## The Controller

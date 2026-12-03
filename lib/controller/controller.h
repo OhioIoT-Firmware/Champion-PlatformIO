@@ -6,7 +6,7 @@
 
 // tier headers the sketch reaches through this file
 #include "mqtt.h"
-#include "messages.h"
+#include "router.h"
 #include "power.h"
 #include "provisioner.h"
 #include "settings.h"
