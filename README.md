@@ -128,6 +128,23 @@ The project is laid out like this.
 src/
     main.cpp
     credentials.template
+examples/
+    Publish/
+        main.cpp
+    Subscribe/
+        main.cpp
+    Commands/
+        main.cpp
+    Settings/
+        main.cpp
+    DeepSleep/
+        main.cpp
+    LightSleep/
+        main.cpp
+    ProvisionOnBoot/
+        main.cpp
+    ProvisionWithPin/
+        main.cpp
 lib/
     controller/
 modules/
